@@ -30,16 +30,34 @@ Aiming at quantitative trading and ML engineering.
   </picture></a>
 </p>
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Lean 4" src="https://img.shields.io/badge/Lean_4-4A4A4A?style=flat-square">
-  <img alt="VBA" src="https://img.shields.io/badge/VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
-</p>
+### 💼 Skills
+
+<table>
+  <tr>
+    <th align="left">I have</th>
+    <th align="left">I'm learning</th>
+    <th align="left">Down-time</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img alt="Python, C, C++, TypeScript, PyTorch" src="https://skillicons.dev/icons?i=python,c,cpp,ts,pytorch"><br>
+      <img alt="Git, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=git,github,githubactions"><br><br>
+      <img alt="Lean 4" src="https://img.shields.io/badge/Lean_4-4A4A4A?style=flat-square">
+      <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+      <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+      <img alt="VBA" src="https://img.shields.io/badge/VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+    </td>
+    <td valign="top">
+      <img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres"><br><br>
+      <img alt="Quant Finance" src="https://img.shields.io/badge/Quant_Finance-0A66C2?style=flat-square">
+    </td>
+    <td valign="top">
+      <img alt="Steam" src="https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white"><br>
+      <img alt="Spotify" src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"><br>
+      <img alt="Strava" src="https://img.shields.io/badge/Strava-FC4C02?style=flat-square&logo=strava&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 ### Markets
 
