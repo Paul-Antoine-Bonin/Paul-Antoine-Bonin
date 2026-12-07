@@ -11,6 +11,7 @@
 </picture>
 
 <p>
+  <a href="https://paul-antoine-bonin.com"><img alt="Website" src="https://img.shields.io/badge/paul--antoine--bonin.com-76BEEA?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/paul-antoine-bonin-4ba6472a2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
   <a href="mailto:paulantoinebonin@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1A7F64?style=flat-square"></a>
 </p>
