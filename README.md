@@ -20,7 +20,7 @@
 
 Student at Mines Paris PSL × Albert School (maths, data, finance).
 Fixed-term contract at Meta. Previously data analyst intern at BNP Paribas, Lisbon.
-Aiming at quantitative trading and ML engineering.
+Working on formal maths in Lean 4, machine learning and useful tools.
 
 <p>
   <a href="https://github.com/pulls?q=is%3Apr+author%3APaul-Antoine-Bonin+org%3Afacebookresearch"><picture>
