@@ -64,15 +64,9 @@ Working on formal maths in Lean 4, machine learning and useful tools.
 
 ### Markets
 
-- [kelly-lab](https://github.com/Paul-Antoine-Bonin/kelly-lab): why betting too big ruins you, even with an edge
-- [earnings-drift](https://github.com/Paul-Antoine-Bonin/earnings-drift): does post-earnings drift still hold?
-- [dividend-drop](https://github.com/Paul-Antoine-Bonin/dividend-drop): does the price really fall by the dividend?
-- [odds-calibration](https://github.com/Paul-Antoine-Bonin/odds-calibration): are bookmakers well calibrated?
-- [crypto-triangular](https://github.com/Paul-Antoine-Bonin/crypto-triangular): how many triangular arbitrages survive the fees?
-- [weekend-effect](https://github.com/Paul-Antoine-Bonin/weekend-effect): calendar anomalies, and why most are not real
-- [hedging-words](https://github.com/Paul-Antoine-Bonin/hedging-words): hedging language in corporate communication
-- [fx-rates-journal](https://github.com/Paul-Antoine-Bonin/fx-rates-journal): daily ECB euro reference rates as tidy CSV
 - [battery-dispatch](https://github.com/Paul-Antoine-Bonin/battery-dispatch): trading a battery on the Portuguese day-ahead power market
+- [odds-calibration](https://github.com/Paul-Antoine-Bonin/odds-calibration): are bookmakers well calibrated?
+- [kelly-lab](https://github.com/Paul-Antoine-Bonin/kelly-lab): why betting too big ruins you, even with an edge
 
 ### ML and data
 
