@@ -78,3 +78,7 @@ Working on formal maths in Lean 4, machine learning and useful tools.
 
 - [cdis-lean](https://github.com/Paul-Antoine-Bonin/cdis-lean): Lean 4 formalization of the Mines Paris probability course, for ATLAS ([blueprint](https://paul-antoine-bonin.github.io/cdis-lean/))
 - [interview-bank](https://github.com/Paul-Antoine-Bonin/interview-bank): quant interview problems, worked through in full
+
+### For fun
+
+- [chess-storage](https://github.com/Paul-Antoine-Bonin/chess-storage): storing text in legal chess games, and reading it back
